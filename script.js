@@ -52,12 +52,12 @@ const quizQuestions = [
     ],
   },
   {
-    question: "What produces the majority of the breathable air on earth?",
+    question: "If you have a pizza with sixteen slices and you give away four, how many slices are left?",
     answers: [
-      { text: "Go", correct: false },
-      { text: "Gd", correct: false },
-      { text: "Au", correct: true },
-      { text: "Ag", correct: false },
+      { text: "12", correct: true },
+      { text: "10", correct: false },
+      { text: "8", correct: false },
+      { text: "6", correct: false },
     ],
   },
 ];
