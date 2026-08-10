@@ -16,43 +16,43 @@ const progressBar = document.getElementById("progress");
 
 const quizQuestions = [
   {
-    question: "What is the capital of France?",
+    question: "What is the capital of the Philippines?",
     answers: [
-      { text: "London", correct: false },
-      { text: "Berlin", correct: false },
-      { text: "Paris", correct: true },
-      { text: "Madrid", correct: false },
+      { text: "Manila", correct: true },
+      { text: "Cebu", correct: false },
+      { text: "Davao", correct: false },
+      { text: "Baguio", correct: false },
     ],
   },
   {
-    question: "Which planet is known as the Red Planet?",
+    question: "Which country is the largest in the world by land area?",
     answers: [
-      { text: "Venus", correct: false },
-      { text: "Mars", correct: true },
-      { text: "Jupiter", correct: false },
-      { text: "Saturn", correct: false },
+      { text: "Russia", correct: true },
+      { text: "Canada", correct: false },
+      { text: "United States", correct: false },
+      { text: "China", correct: false },
     ],
   },
   {
-    question: "What is the largest ocean on Earth?",
+    question: "How many colors are in a rainbow?",
     answers: [
-      { text: "Atlantic Ocean", correct: false },
-      { text: "Indian Ocean", correct: false },
-      { text: "Arctic Ocean", correct: false },
-      { text: "Pacific Ocean", correct: true },
+      { text: "5", correct: false },
+      { text: "6", correct: false },
+      { text: "7", correct: true },
+      { text: "8", correct: false },,
     ],
   },
   {
-    question: "Which of these is NOT a programming language?",
+    question: "How many planets make up the solar system? ",
     answers: [
-      { text: "Java", correct: false },
-      { text: "Python", correct: false },
-      { text: "Banana", correct: true },
-      { text: "JavaScript", correct: false },
+      { text: "7", correct: false },
+      { text: "8", correct: true },
+      { text: "9", correct: false },
+      { text: "10", correct: false },
     ],
   },
   {
-    question: "What is the chemical symbol for gold?",
+    question: "What produces the majority of the breathable air on earth?",
     answers: [
       { text: "Go", correct: false },
       { text: "Gd", correct: false },
