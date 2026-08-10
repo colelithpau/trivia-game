@@ -40,7 +40,7 @@ body {
 /* START SCREEN */
 
 #start-screen h1 {
-  color: #e86a33;
+  color: #4e33e8;
   margin-bottom: 20px;
   font-size: 2.5rem;
 }
@@ -77,9 +77,9 @@ body {
 }
 
 .answer-btn {
-  background-color: #f8f0e5;
+  background-color: #f1e5f8;
   color: #333;
-  border: 2px solid #eadbc8;
+  border: 2px solid #9d64d1;
   border-radius: 10px;
   padding: 1rem;
   cursor: pointer;
@@ -88,7 +88,7 @@ body {
 }
 
 .answer-btn:hover {
-  background-color: #eadbc8;
+  background-color: #e2a7f0;
   border-color: #dac0ae;
 }
 
@@ -101,7 +101,7 @@ body {
 .answer-btn.incorrect {
   background-color: #fff0f0;
   border-color: #ffbdbd;
-  color: #dc3545;
+  color: #dd3747;
 }
 
 .progress-bar {
@@ -114,7 +114,7 @@ body {
 
 .progress {
   height: 100%;
-  background-color: #e86a33;
+  background-color: #8133e8;
   width: 0%;
   transition: width 0.3s ease;
 }
@@ -122,7 +122,7 @@ body {
 /* RESULT SCREEN */
 
 #result-screen h1 {
-  color: #e86a33;
+  color: #ae00da;
   margin-bottom: 30px;
 }
 
@@ -142,11 +142,11 @@ body {
 #result-message {
   font-size: 1.5rem;
   font-weight: 600;
-  color: #e86a33;
+  color: #560cac;
 }
 
 button {
-  background-color: #e86a33;
+  background-color: #6933e8;
   color: white;
   border: none;
   border-radius: 10px;
@@ -157,7 +157,7 @@ button {
 }
 
 button:hover {
-  background-color: #d45b28;
+  background-color: #8e21c0;
 }
 
 /* RESPONSIVE DESIGN */
